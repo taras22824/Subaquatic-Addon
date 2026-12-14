@@ -14,7 +14,9 @@ Instead of requiring the full **Subaquatic** mod, this lightweight standalone po
 * **Minecraft Forge** (1.12.2)
 * **AssetMover** *(Required)*
 * **Fluidlogged API** *(Required)*
+* **Oceanic Expanse or Update Aquatic Backport *(Required)*
 
 ### 🙏 Credits:
+* Update Aquatic Backport by ExiledRadio
 * Created by **taras22824**.
 * Inspired by the mechanics and visual effects of **Subaquatic** (by *jbredwards*).
